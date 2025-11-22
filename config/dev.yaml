@@ -1,0 +1,29 @@
+db:
+ dsn: "root:root@tcp(localhost:3306)/coinhub"
+
+redis:
+  addr: "localhost:6379"
+
+log:
+  debug: false
+
+kafka:
+ addrs:
+  - "localhost:9094"
+
+etcd:
+ Endpoints:
+  - "localhost:2379"
+
+grpc:
+ client:
+  interactive:
+   name: "interactive"
+   secure: false
+
+#流量控制的client的配置
+#grpc:
+# client:
+#  interactive:
+#   addr: "localhost:8090"
+#   secure: false
